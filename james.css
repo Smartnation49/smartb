@@ -1,0 +1,85 @@
+body{
+    background-color: aqua;
+}
+.gem{
+    border: thin solid ;
+    text-transform: uppercase;
+    font-size: 15px;
+    text-align: center;
+    padding: 60px 20px;
+    place-content: center;
+    background-color: blueviolet;
+}
+.gem .ear{
+    text-transform: none;
+    margin-bottom: 30px;
+    font-size: larger;
+}
+.gem .timo{
+    padding: 10px 25px;
+    background-color: white;
+    color: black;
+    text-transform: none;
+    text-decoration: none;
+}
+.gem .semi{
+    padding: 10px 25px;
+    text-transform: none;
+    text-decoration: none;
+    background-color: brown;
+    color: aquamarine;
+}
+.gero{
+    text-transform: uppercase;
+    font-size: 20px;
+    text-align: center;
+    color: blue;
+    margin-bottom: 15px;
+}
+.kelly{
+    /* border: thin solid green; */
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    text-align: center;
+    padding: 10px;
+    /* background-color: green; */
+    border-radius: 20px;
+}
+.kelly .kev{
+    border: thin solid black;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: black;
+    /* height: 300px; */
+    /* width: 200px; */
+}
+.kelly .kev:hover{
+    background-color: red;
+    transform: scale(1.1);
+}
+.kelly .kev a{
+    border: thin solid blueviolet;
+    padding: 2px 23px;
+    border-radius: 20px;
+    display: block;
+    text-transform: uppercase;
+    text-decoration: none;
+    background-color: purple;
+    color: white;
+    margin: 10px;
+    width: 85px;
+}
+.kev a:hover{
+    background-color: green;
+}
+footer{
+    text-align: center;
+    text-transform: capitalize;
+    background-color: black;
+    font-size: 20px;
+    color: white;
+    padding: 40px;
+    place-content: center;
+    margin-top: 35px;
+}

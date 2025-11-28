@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+html{
+     font-family: "Poppins", sans-serif;
+
+}
+.imageside{
+    /* border: thin solid red; */
+    height: 600px;
+
+    background-image: url(jbl.JPG);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 0 60%;
+    margin-bottom: 15px;
+}
+.imageside h2{
+    background-color: blue;
+    color: white;
+    text-transform: capitalize;
+    padding: 15px;
+    width: 400px;
+    
+    position: relative;
+    left: 80px;
+    top: 50px;
+    
+}
+.services{
+    text-align: center;
+    color: blue;
+    text-transform: capitalize;
+    font-size: 22px;
+    margin: 0%;
+    margin-bottom: 10px;
+}
+.underline{
+    border: thin solid blue;
+    width: 200px;
+    margin: auto;
+}
+.cardcontainer{
+    /* border: thin solid green; */
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+.card{
+    border: thin solid;
+    gap: 10px;
+    padding: 10px;
+    margin: auto;
+    border-radius: 5px;
+}
+h4{
+    text-transform: capitalize;
+    color: blue;
+}
+.number{
+    background-color: blue;
+    width: 4%;
+    border-radius: 50px;
+    text-align: center;
+    color: white;
+    padding: 2px;
+}
+.number_u{
+    background-color: white;
+    color: blue;
+    width: 4%;
+    border-radius: 50px;
+    text-align: center;
+}
+.card_o{
+    background-color: blue;
+    border: thin solid;
+    gap: 10px;
+    padding: 10px;
+    margin: auto;
+    border-radius: 5px
+}
+.to{
+    text-transform:capitalize;
+    color: white;
+}
+.card_o p{
+    color: white;
+}
+.footer{
+    border: thin solid red;
+    margin-top: 25px;
+    background-image: url(jbl.JPG);
+    padding: 8px;
+    position: relative;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.footer::before{
+    content: '';
+    /* border: 2px solid red; */
+    width: 100%;
+    position: absolute;
+    height: 100%;
+    top: 0;
+    left: 0;
+    /* background-color: rgba(18, 18, 32,0.7); */
+    background-image: linear-gradient(
+        to right,
+        rgba(0, 0, 255, 0.7),
+        rgba(80, 64, 64, 0.7)
+    );
+
+}
+.footer > *{
+    position: relative;
+    z-index: 19;
+
+}
+.footer_items{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+.ju{
+    /* text-align: center; */
+    text-transform: capitalize;
+    color: white;
+}
+.fu{
+ text-transform: capitalize;
+ color: white;
+}
+.kp{
+    text-transform: capitalize;
+    color: white;
+}
+a{
+    color: white;
+    
+}
+form input{
+    margin-bottom: 10px;
+    padding: 5px;
+}
+button{
+    width: 180px;
+    background-color: blue;
+    padding: 5px;
+    border: 0;
+    color: white;
+}

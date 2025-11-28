@@ -1,0 +1,219 @@
+.container{
+    display: flex;
+    justify-content: space-between;
+    border: thin solid;
+    font-size: 10px;
+    text-transform: capitalize;
+    padding: 10px;
+}
+.inner-container{
+    /* border: thin solid; */
+
+}
+.cru{
+    /* border: thin solid; */
+}
+.tee{
+    /* border: thin solid; */
+    place-content: center;
+}
+.tee button{
+    margin: 0;
+}
+.dev{
+    border: thin solid;
+    text-align: center;
+    gap: 20px;
+    height: 450px;
+    background-color: 
+        rgba(53, 120, 186, 0.941)
+}
+.porto{
+    display: flex;
+    justify-content: center;
+    margin-top: 2%;
+}
+.osu{
+    color: blue;
+}
+.jim{
+    color: blueviolet;
+}
+.flu{
+    border: thin solid;
+}
+.hep{
+    border: thin solid;
+}
+.kite{
+    border: thin solid;
+    padding: 8px;
+}
+button{
+    margin-top: 8px;
+}
+.buff h1{
+    margin: 0;
+    margin-top: 3%;
+}
+.porto{
+    gap: 2%;
+    font-size: 13px;
+
+}
+.flu{
+    padding: 1%;
+    width: 180px;
+    border-radius: 8px;
+    text-transform: capitalize;
+    height: 90px;
+    background-color: blueviolet;
+    color: white;
+
+}
+.hep{
+    padding: 1%;
+    width: 200px;
+    border-radius: 8px;
+    text-transform: capitalize;
+    height: 90px;
+    background-color: blueviolet;
+    color: white;
+
+;
+}
+.kite{
+    padding: 1%;
+    width: 180px;
+    border-radius: 8px;
+    text-transform: capitalize;
+    height: 90px;
+    background-color: blueviolet;
+    color: white;
+
+;
+}
+h3{
+    margin: 0;
+    
+}
+.flu p{
+    margin: 0;
+    margin-top: 5px;
+}
+.hep p{
+    margin: 0;
+    margin-top: 5px;
+}
+.kite p{
+    margin: 0;
+    margin-top: 5px;
+}
+.hub{
+    background-color: rgba(30, 67, 217, 0.89);
+    padding: 4px;
+    border-radius: 18px;
+    color: white;
+    text-transform: capitalize;
+}
+.puff button{
+    padding: 4px;
+    border-radius: 18px;
+    text-transform: capitalize;
+}
+.buff p{
+    color: white;
+}
+.tut{
+    color: white;
+}
+.kii{
+    color: white;
+}
+.boot{
+    display: flex;
+    justify-content: center;
+    gap: 4%;
+    margin-bottom: 4%;
+    font-size: 13px;
+}
+.best{
+    display: flex;
+    justify-content: center;
+    gap: 4%;
+    font-size: 13px;
+}
+.ant{
+    text-align: center;
+    margin-bottom: 40px;
+    /* border: thin solid; */
+}
+.viva{
+    border: thin solid;
+    height: 800px;
+    text-transform: capitalize;
+}
+.far{
+    /* border: thin solid; */
+    text-align: center;
+}
+.win{
+    /* border: thin solid; */
+    text-align: center;
+
+}
+.lose{
+    /* border: thin solid; */
+    text-align: center;
+
+}
+.gud{
+    /* border: thin solid; */
+    text-align: center;
+}
+.san{
+    /* border: thin solid; */
+    text-align: center;
+
+}
+.paw{
+    /* border: thin solid; */
+    text-align: center;
+
+}
+.oil{
+    color: blueviolet;
+}
+.mo{
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+    border: thin solid;
+    width: 850px;
+    margin: auto;
+    margin-top: 40px;
+    border-radius: 12px;
+    background-color: rgba(59, 59, 222, 0.803);
+    color: white;
+    font-size: 12px;
+}
+.dog{
+    text-align: center;
+}
+.rat{
+    color: blueviolet;
+}
+.rep{
+    background-color: skyblue;
+    border-radius: 10px;
+    text-transform: capitalize;
+    color: white;
+}
+.tee button{
+    border: 0;
+    text-transform: capitalize;
+    font-weight: bolder;
+}
+.ant p{
+    margin-top: 0;
+}

@@ -1,0 +1,99 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primarycolor1: #c4aaff;
+    --primarycolor2: #8855ff;
+    --primarycolor3: #4d00ff;
+    --primarycolor4: #3c00c6;
+    --primarycolor5: #2a008c;
+    --bg1: #f7f8fc;
+    --bg2: #cdd0fa;
+    --bg3: #7f86f2;
+    --red: #fb3748;
+    --darkred: #d00416;
+    --green: #84ebb4;
+    --darkgreen: #1fc16b;
+}
+
+:root{
+    --wudth: 50% ;
+}
+
+.container {
+    height: 100vh;
+
+    background-image: linear-gradient(to right,
+            var(--bg2) 60%, var(--bg3) 40%);
+
+    place-content: center;
+
+}
+
+.container .inner_container {
+    border: thin solid green;
+    padding: 10px;
+
+    width: 80%;
+    margin: auto;
+
+    display: flex;
+
+}
+
+.container .inner_container .sides {
+    border: thin solid red;
+    width:var(--wudth);
+    margin-top: 30px;
+}
+
+.container .inner_container:first-child {
+    text-align: center;
+    text-transform: capitalize;
+
+}
+
+.container .inner_container .sides h1 {
+    text-transform: capitalize;
+}
+.inside_container{
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    margin-top: 30px;
+    
+}
+.outside{
+    margin-top: 30px;
+  
+}
+p{
+    margin-top: 10px;
+}
+h3{
+    margin-top: 30px;
+    border: thin solid blue;
+    margin-bottom: 100px;
+    height: 40px;
+    place-content: center;
+    width: 300px;
+    position: relative;
+    left: 160px;
+    background-color: blue;
+    color: white;
+}
+.outside h2{
+    border: thin solid blue;
+    height: 100px;
+    place-content: center;
+    width: 100px;
+    margin: auto;
+    border-radius: 8px;
+    color: blue;
+    background-color: #7f86f2;
+    font-size: 15px;
+    text-transform: capitalize;
+}

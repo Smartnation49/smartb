@@ -1,0 +1,75 @@
+
+html {
+     font-family: "Poppins", sans-serif;
+     font-size: 13px;
+}
+
+h1{
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 20px;
+    margin-bottom: 50px;
+    margin-top: 30px;
+}
+p{
+   font-weight: 700;
+    text-transform: capitalize;
+    /* margin-bottom: 70px; */
+}
+.berry{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+tr{
+
+    display: flex;
+    gap:20px;
+}
+th{
+    border: thin solid;
+    padding: 10px 23px;
+    color: purple;
+}
+.vd{
+    background-color: purple;
+    color: white;
+}
+.para {
+    text-align: center;
+}
+.edu{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    /* border: 1px solid; */
+    
+    
+}
+.edu .era{
+    display:block;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+    /* padding-bottom: 150px; */
+    border-radius: 8px;
+}
+.era{
+    display: flex;
+    /* border: thin solid; */
+}
+.ere {
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+    border-radius: 8px;
+    height: 300px;
+    padding-inline: 10px;
+   
+}
+.ere img {
+     transition: all 1s ease;
+}
+.ere:hover img{
+    transform: scale(1.2);
+}
+.sen{
+    border: thin solid;
+}

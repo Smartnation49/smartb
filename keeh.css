@@ -1,0 +1,148 @@
+.container {
+    display: flex;
+    justify-content: space-between;
+    border: thin solid;
+    background-color: aliceblue;
+}
+.futo{
+    /* border: thin solid; */
+    text-transform: capitalize;
+    width: 50%;
+    margin-left: 3%;
+
+}
+.tim{
+    border: thin solid;
+}
+.futo h1{
+    margin: 0;
+}
+.futo p{
+    margin-top: 0;
+    color: red;
+}
+.tim p{
+    font-style: italic;
+    text-transform: capitalize;
+}
+.green{
+    color: green;
+
+}
+.rok{
+    color: green;
+}
+.tu{
+    background-color: green;
+    color: white;
+    padding: 12px 12px;
+    border-radius: 8px;
+    font-size: 18px;
+}
+button{
+    color: green;
+    padding: 12px 12px;
+    border-radius: 8px;
+    font-size: 18px;
+    text-transform: capitalize;
+    margin: 2%;
+    margin-right: 1%;
+}
+.ajebo{
+    display: flex;
+    gap: 15%;
+    /* margin-top: 5%; */
+    border: thin solid;
+    background-color: aliceblue;
+    text-transform: capitalize;
+    height: 400px;
+    
+}
+.rep{
+    border: thin solid;
+    padding: 9%;
+    width: 30px;
+    border-radius: 12px;
+    margin-top: 3%;
+    height: 30px;
+
+}
+.uber{
+    margin-top: 4%;
+    margin-left: 3%;
+}
+body{
+    background-color: purple;
+}
+.yes{
+    border: thin solid;
+    margin-top: 10%;
+    display: flex;
+    justify-content: center;
+    height: 300px;
+    gap: 20px;
+}
+.no{
+    border: thin solid;
+    width: 400px;
+    text-align: center;
+    place-content: center;
+    background-color: aliceblue;
+    border-radius: 8px;
+    height: 270px;
+}
+.but{
+    border: thin solid;
+    width: 400px;
+    text-align: center;
+    place-content: center;
+    background-color: aliceblue;
+    border-radius: 8px;
+    height: 270px;
+}
+.rum{
+    border: thin solid;
+    width: 400px;
+    text-align: center;
+    place-content: center;
+    background-color: aliceblue;
+    border-radius: 8px;
+    height: 270px;
+}
+h2{
+    text-transform: capitalize;
+}
+.ear{
+    /* border: thin solid; */
+    display: flex;
+    /* justify-content: center; */
+    gap: 8%;
+    margin-left: 5%;
+    text-transform: capitalize;
+    /* background-color: black; */
+    color: white;
+}
+.rim{
+    border: thin solid;
+    width: 85%;
+    justify-content: center;
+    margin-left: 5%;
+    color: white;
+    margin-top: 18px;
+}
+.eye h1{
+    color: green;
+}
+p{
+    color: red;
+}
+.gum{
+    border: thin solid;
+    height: 350px;
+    background-color: black;
+}
+h4{
+    color: white;
+    margin-left: 5%;
+    margin-bottom: 15px;
+}

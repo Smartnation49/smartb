@@ -1,0 +1,80 @@
+.smartcard{
+    /* border: thin solid green; */
+    height: 400px;
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.smartcard .sim{
+    /* border: thin solid blue; */
+    padding: 3px;
+    height: 350px;
+    width: 300px;
+    border-radius: 8px; 
+}
+.smartcard .sim:hover{
+    background-color: brown;
+}
+.smartcard .sim a{
+    padding: 6px 23px;
+    /* border: thin solid; */
+    border-radius: 20px;
+    background-color: green;
+    display: block;
+    width: fit-content;
+    /* margin-top: 40px; */
+    margin: 20px auto;
+    text-decoration: none;
+    
+}
+.smartcard .sim a:hover{
+    background-color: yellow;
+}
+.sim:hover{
+    transform: scale(1.1);
+}
+
+.hero {
+    /* border: thin solid red; */
+    height: 400px;
+    margin-bottom: 10px;
+    text-align: center;
+    place-content: center;
+    background-color: brown;
+}
+.hero .learn {
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border: thin solid yellow;
+    padding: 10px 20px;
+}
+.hero p{
+    margin-bottom: 30px;
+}
+.hero .read{
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: thin solid yellow;
+
+}
+.product {
+    text-align: center;
+    text-transform: capitalize;
+    font-size: 1.6rem;
+}
+footer {
+    height: 300px;
+    background-color: rgb(49, 47, 47);
+    /* border: thin solid red; */
+    text-align: center;
+    place-content: center;
+    color: white;
+    margin-top: 20px;
+}

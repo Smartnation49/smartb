@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: bisque;
+}
+body {
+      font-family: "Poppins", sans-serif;
+      /* font-size: 14px; */
+}
+.ate{
+    /* border: thin solid green; */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.rim{
+    /* border: thin solid; */
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    /* margin-top: 30px; */
+}
+/* .upper{
+    border: thin solid ;
+} */
+.lower{
+    /* border: thin solid red; */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    font-size: 14px;
+}
+ .lower .yam{
+    /* border: thin solid yellow; */
+    width: calc(50% - 10px);
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+}
+.yam .headerAndicon{
+    /* border: thin solid red; */
+
+} 
+.yam  span{
+    /* border: thin solid blue; */
+    background-color: skyblue;
+    font-size: 24px;
+    color: rgba(133, 94, 230, 0.493);
+    display: block;
+    height: fit-content;
+    border-radius: 6px;
+}
+.tey{
+    display: flex;
+    margin-right: auto;
+    margin-left: auto;
+    /* border: thin solid red; */
+    gap: 40px;
+    padding: 10px;
+    border-radius: 10px;
+    width: max-content;
+    margin-top: 60px;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+p{
+    text-transform: capitalize;
+    margin-top: 20px;
+    font-size: 15px;
+    
+}
+.rey{
+    font-size: 10px;
+    text-transform: capitalize;
+}
+.rex{
+    font-size: 10px;
+    text-transform: capitalize;
+}
+.rus{
+    font-size: 10px;
+    text-transform: capitalize;
+}
+.rit button{
+    font-size: 20px;
+    margin-top: 15px;
+    border: thin solid blue;
+    padding: 6px;
+    border-radius: 7px;
+    background-color: blueviolet;
+    color: white;
+}
+.rap{
+    text-align: center;
+    margin-top: 50px;
+}
+.fa-magnifying-glass{
+    font-size: small;
+}
+.son{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+
+}
+.jay{
+    text-align: center;
+
+}
+.yo{
+    text-align: center;
+}
+.star{
+    text-align: center;
+}
+.fa-location-dot{
+    /* border: thin solid; */
+    font-size: 30px;
+    margin-bottom: 25px;
+    background-color: aqua;
+    color: blue;
+    padding: 7px;
+    border-radius: 6px;
+    width: fit-content;
+}
+.fa-calendar-week{
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: brown;
+    /* border: thin solid; */
+    padding: 7px;
+    border-radius: 6px;
+    background-color: bisque;
+}
+.fa-car{
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: chocolate;
+    /* border: thin solid; */
+    padding: 7px;
+    background-color: burlywood;
+    border-radius: 6px;
+    width: fit-content;
+
+}
